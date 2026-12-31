@@ -22,7 +22,7 @@ html {
     flex-direction: column;
     align-items: center;
     justify-content: center;
-    padding: 60px;
+    padding: 30px;
 }
 
 .profile>img {
@@ -80,7 +80,7 @@ html {
 
 .footer {
     text-align: center;
-    padding: 60px;
+    padding: 80px;
 }
 
 .footer>i {
